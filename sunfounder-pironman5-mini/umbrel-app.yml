@@ -1,0 +1,36 @@
+manifestVersion: 1
+id: sunfounder-pironman5-mini
+category: automation
+name: Pironman 5 Mini
+icon: "https://raw.githubusercontent.com/sunfounder/umbrel-community-app-store/main/sunfounder-pironman5-mini/icon.svg"
+version: "1.3.11"
+tagline: Compact aluminum case with single NVMe, PWM fan, OLED & RGB for Pi 5
+description: |-
+  Compact aluminum case for Raspberry Pi 5 with a single NVMe SSD slot, PWM cooling fan, WS2812 addressable RGB LEDs, and a 0.96" OLED display.
+
+  Key features:
+  - Single NVMe PCIe slot for SSD or AI accelerator (Hailo-8/8L)
+  - 0.96" OLED display for real-time system monitoring
+  - PWM fan control with customizable temperature curves
+  - WS2812 addressable RGB LEDs with programmable effects
+  - Compact aluminum design with excellent heat dissipation
+  - Web dashboard on port 34001
+  - Real-time data logging with InfluxDB
+developer: SunFounder
+website: https://github.com/sunfounder/pironman5
+dependencies: []
+repo: https://github.com/sunfounder/pironman5
+support: https://github.com/sunfounder/pironman5/issues
+port: 34001
+gallery:
+  - "https://raw.githubusercontent.com/sunfounder/umbrel-community-app-store/main/sunfounder-pironman5-mini/1.png"
+  - "https://raw.githubusercontent.com/sunfounder/umbrel-community-app-store/main/sunfounder-pironman5-mini/2.png"
+  - "https://raw.githubusercontent.com/sunfounder/umbrel-community-app-store/main/sunfounder-pironman5-mini/3.png"
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+deterministicPassword: false
+torOnly: false
+submitter: SunFounder
+submission: ""
+releaseNotes: ""
